@@ -1,0 +1,38 @@
+alias home="cd ~"
+alias dev="cd ~/dev"
+alias dots="cd ~/dev/dotfiles"
+alias downloads="cd ~/Downloads"
+alias docs="cd ~/Documents"
+alias desktop="cd ~/Desktop"
+
+alias ..="cd .."
+alias ..2="cd ../.."
+alias ..3="cd ../../.."
+alias ..4="cd ../../../.."
+alias ..5="cd ../../../../.."
+alias ..6="cd ../../../../../.."
+alias ..7="cd ../../../../../../.."
+alias ..8="cd ../../../../../../../.."
+alias ..9="cd ../../../../../../../../.."
+
+alias aliases="vim ~/.aliases"
+alias functions="vim ~/.functions"
+alias vimrc="vim ~/.vimrc"
+alias tmuxconf="vim ~/.tmux.conf"
+
+alias c="clear"
+alias h="history"
+alias l="ls -laG"
+alias q="exit"
+
+alias grep="grep --color=auto"
+
+alias gs="git status"
+alias gd="git diff"
+alias gc="git commit -m"
+alias gb="git branch"
+alias ga="git add"
+alias gpo="git push origin"
+alias gpom="git push origin main"
+
+load_dotfile_success ".aliases"
