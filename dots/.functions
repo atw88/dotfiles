@@ -1,0 +1,31 @@
+print_term_colors() {
+}
+
+mkd() {
+    mkdir -p "$@" && cd "$@"
+}
+
+clone() {
+    git clone "$1" && cd "$(basename "$1" .git)"
+}
+
+encode64() {
+    echo -n "$1" | base64
+}
+
+decode64() {
+    echo -n "$1" | base64 -D
+}
+
+most() {
+    history 0 | awk '{print $2}' | sort | uniq -c | sort -nr | column -t | nl | head -n40
+}
+
+gitsync() {
+    git checkout main && git fetch upstream && git merge upstream/main
+}
+
+gpob() {
+    local gitbranch=$(git branch --show-current)
+    git push origin $gitbranch
+}
