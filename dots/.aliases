@@ -35,4 +35,8 @@ alias ga="git add"
 alias gpo="git push origin"
 alias gpom="git push origin main"
 
+alias brewu="brew update && brew upgrade && brew cleanup && brew doctor"
+
+alias timer="echo 'Timer Started. Stop via Ctrl+D.' && date && time cat && date"
+
 load_dotfile_success ".aliases"

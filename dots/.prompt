@@ -1,0 +1,10 @@
+COLOR_DEF=$'%{\e[0m%}'
+COLOR_DIR=$'%{\e[38;5;1m%}'
+COLOR_GIT=$'%{\e[38;5;39m%}'
+COLOR_CUR=$'%{\e[38;5;15m%}'
+
+function parse_git_branch() {
+    git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ (\1)/'
+}
+
+load_dotfile_success ".prompt"
